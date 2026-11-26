@@ -29,7 +29,7 @@ const { chromium } = require('playwright-core');
     assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
     await page.locator('.theme-toggle').click();
     assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
-    await page.goto('https://manasraj.vercel.app/articles/cron_jobs_to_priviliage_esc.html');
+    await page.goto('https://manasraj.vercel.app/articles/cron_jobs_to_privilege_esc.html');
     assert.equal(await page.locator('.article-hero-media img').count(), 1);
     await page.locator('#cron-file').check();
     assert.match(await page.locator('#cron-assessment').innerText(), /Review privilege boundary/);

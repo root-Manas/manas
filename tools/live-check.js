@@ -12,7 +12,7 @@ const routes = [
   ['/articles/PPF-model.html', 'Explore the frontier'],
   ['/articles/antenna-wave-propagation.html', 'Radio link budget'],
   ['/articles/thinking-like-infrastructure.html', 'Evidence-weighting exercise'],
-  ['/articles/cron_jobs_to_priviliage_esc.html', 'Trace the boundary'],
+  ['/articles/cron_jobs_to_privilege_esc.html', 'Trace the boundary'],
   ['/archive.html', 'WRITING BY MANAS'],
   ['/sitemap.xml', '/articles/PPF-model.html'],
   ['/feed.xml', 'rss version'],

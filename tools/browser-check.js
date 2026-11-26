@@ -50,7 +50,7 @@ const { chromium } = require('playwright-core');
   assert.match(await page.locator('.archive-hero').innerText(), /Electronics Engineering/);
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
   await page.screenshot({ path: path.join(os.tmpdir(), 'manas-light-archive.png') });
-  for (const slug of ['PPF-model', 'antenna-wave-propagation', 'thinking-like-infrastructure', 'cron_jobs_to_priviliage_esc']) {
+  for (const slug of ['PPF-model', 'antenna-wave-propagation', 'thinking-like-infrastructure', 'cron_jobs_to_privilege_esc']) {
     await page.goto(`http://127.0.0.1:4177/articles/${slug}.html`);
     assert.equal(await page.locator('.article-hero-media img').count(), 1, slug);
     assert.equal(await page.locator('.article-hero-media img').evaluate(image => image.complete && image.naturalWidth > 0), true, `${slug} figure failed to load`);
@@ -72,7 +72,7 @@ const { chromium } = require('playwright-core');
       await page.locator('.sim-clues input').first().check();
       assert.match(await page.locator('#recon-score').innerText(), /15/);
     }
-    if (slug === 'cron_jobs_to_priviliage_esc') {
+    if (slug === 'cron_jobs_to_privilege_esc') {
       await page.locator('#cron-file').check();
       assert.match(await page.locator('#cron-assessment').innerText(), /Review privilege boundary/);
     }
@@ -101,7 +101,7 @@ const { chromium } = require('playwright-core');
   const width = await page.evaluate(() => ({ content: document.documentElement.scrollWidth, viewport: window.innerWidth }));
   await page.screenshot({ path: path.join(os.tmpdir(), 'manas-new-mobile.png') });
   assert.ok(width.content <= width.viewport + 1, `Mobile overflow: ${JSON.stringify(width)}`);
-  await page.goto('http://127.0.0.1:4177/articles/cron_jobs_to_priviliage_esc.html');
+  await page.goto('http://127.0.0.1:4177/articles/cron_jobs_to_privilege_esc.html');
   const articleWidth = await page.evaluate(() => ({ content: document.documentElement.scrollWidth, viewport: window.innerWidth }));
   assert.ok(articleWidth.content <= articleWidth.viewport + 1, `Mobile article overflow: ${JSON.stringify(articleWidth)}`);
   const stillPage = await browser.newPage({ reducedMotion: 'reduce' });

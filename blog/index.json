@@ -42,7 +42,7 @@
     "readingMinutes": 11
   },
   {
-    "slug": "cron_jobs_to_priviliage_esc",
+    "slug": "cron_jobs_to_privilege_esc",
     "title": "Cron Jobs and Privilege Escalation: Mechanics and Mitigation",
     "description": "A close look at cron's privilege boundary: path resolution, file ownership, shell behavior, race conditions, safe auditing, and how to design jobs that do not inherit writable code.",
     "date": "2024-05-09",
