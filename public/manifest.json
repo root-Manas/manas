@@ -1,7 +1,7 @@
 {
-  "name": "Manas — Tools, Security & Writing",
-  "short_name": "Manas",
-  "description": "Tools and writing by Manas, from Mumbai. Electronics Engineering, ops, and security research.",
+  "name": "manas.",
+  "short_name": "manas.",
+  "description": "Apps and tools by Manas, from Mumbai.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
