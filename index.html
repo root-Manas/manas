@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f7f5f0">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('manas-theme')||'light'}catch{document.documentElement.dataset.theme='light'}</script>
-  <meta name="description" content="I'm Manas, from Mumbai. I studied Electronics Engineering, work in ops, and build tools and write about security research and infrastructure.">
+  <meta name="description" content="I'm Manas, from Mumbai. I studied Electronics Engineering, work in ops, and build apps, security tools, and software.">
   <link rel="canonical" href="https://manasraj.vercel.app/">
-  <meta property="og:type" content="website"><meta property="og:title" content="Manas — From Mumbai"><meta property="og:description" content="Electronics Engineering, ops, security research, tools, and writing."><meta property="og:url" content="https://manasraj.vercel.app/"><meta property="og:image" content="https://manasraj.vercel.app/public/og-card.png">
+  <meta property="og:type" content="website"><meta property="og:title" content="Manas — From Mumbai"><meta property="og:description" content="Electronics Engineering, ops, apps, and security tools."><meta property="og:url" content="https://manasraj.vercel.app/"><meta property="og:image" content="https://manasraj.vercel.app/public/og-card.png">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Manas — Tools, Security & Writing</title>
-  <link rel="icon" href="favicon.png?v=3" type="image/png"><link rel="manifest" href="public/manifest.json"><link rel="alternate" type="application/rss+xml" title="Manas field notes" href="feed.xml">
+  <title>Manas — Apps, Tools & Security</title>
+  <link rel="icon" href="favicon.png?v=3" type="image/png"><link rel="manifest" href="public/manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Special+Elite&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=7"><link rel="stylesheet" href="theme.css?v=1"><link rel="stylesheet" href="folio.css?v=4">
-  <script src="theme.js?v=1" defer></script><script src="vendor/anime.umd.min.js" defer></script><script src="site.js?v=9" defer></script><script src="lab.js?v=7" defer></script><script src="blog.js?v=7" defer></script>
+  <script src="theme.js?v=1" defer></script><script src="vendor/anime.umd.min.js" defer></script><script src="site.js?v=9" defer></script><script src="lab.js?v=7" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Manas","url":"https://manasraj.vercel.app/","sameAs":["https://github.com/root-Manas","https://www.linkedin.com/in/manasraj-singh"],"jobTitle":"Operations professional","knowsAbout":["Electronics Engineering","Security research","Web applications","Reconnaissance"]}</script>
 </head>
 <body data-page="home">
@@ -22,7 +22,7 @@
   <div class="site-shell">
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Manas home"><span class="brand-glyph">M<span>/</span></span><span>MANAS<span class="red">.</span></span></a>
-      <nav aria-label="Primary"><a href="#about">About</a><a href="#work">Work</a><a href="archive.html">Writing</a><a href="#lab">Tools</a></nav>
+      <nav aria-label="Primary"><a href="#about">About</a><a href="#work">Work</a><a href="#lab">Tools</a></nav>
       <div class="header-status mono">MUMBAI, INDIA</div>
       <a class="header-contact mono" href="mailto:dev.manas@protonmail.com">EMAIL <span>↗</span></a>
     </header>
@@ -34,7 +34,7 @@
             <h1 id="hero-title">hi, i'm <span class="red">manas.</span></h1>
             <p>an electronics engineer from mumbai who ended up somewhere between product, code, and figuring shit out. i build tools, break things, obsess over random ideas, and occasionally turn them into something useful.</p>
             <p>this is where i keep the things that make it past the chaos</p>
-            <div class="hero-actions"><a class="button button-red" href="#work">see my work <span>↗</span></a><a class="button button-outline" href="archive.html">read my writing <span>↗</span></a></div>
+            <div class="hero-actions"><a class="button button-red" href="#work">see my work <span>↗</span></a></div>
             <div class="hero-quick mono"><span>elsewhere:</span><a href="https://github.com/root-Manas" target="_blank" rel="noopener noreferrer">github ↗</a><a href="mailto:dev.manas@protonmail.com">email ↗</a></div>
           </div>
           <figure class="hero-photo"><img class="hero-portrait" src="public/assets/manas-avatar.png" alt="Illustrated portrait from Manas's GitHub profile" width="400" height="400"><figcaption>fig. 01 / me, more or less.</figcaption></figure>
@@ -57,19 +57,14 @@
         <div class="section-top"><span class="section-no mono">PROJECTS</span></div>
         <div class="section-title-row"><div><h2 id="work-title">Things I've <span>made.</span></h2><p>Some of these started because I needed them. Some were just fun to try.</p></div></div>
         <div class="project-grid">
-          <a class="project-card project-featured" href="https://webdorks.vercel.app/" target="_blank" rel="noopener noreferrer"><div class="project-visual video-visual"><video autoplay muted loop playsinline preload="metadata" poster="public/assets/webdorks-poster.png"><source src="public/assets/webdorks.webm" type="video/webm"></video><span class="media-caption mono">A LOOK AT THE CURRENT VERSION</span></div><div class="project-body"><span class="project-type mono">WEB SEARCH</span><h3>WebDorks <span>↗</span></h3><p>I built this to keep useful search queries in one place. It fills in target details, filters the collection, and gets me to the query faster.</p><div class="project-tags mono"><span>OSINT</span><span>SEARCH</span></div></div></a>
+          <a class="project-card project-featured" href="https://getouting.vercel.app/" target="_blank" rel="noopener noreferrer"><div class="project-visual"><img src="public/assets/outing-preview.png" alt="Outing Android app screens: Home, Outing Details, Feed, and Profile" loading="lazy" width="1200" height="628"><span class="media-caption mono">ANDROID · V1.1.7 RELEASE</span></div><div class="project-body"><span class="project-type mono">MOBILE APP · LIVE</span><h3>Outing <span>↗</span></h3><p>A React Native community app for finding nearby activities, hosting plans with Mapbox pins and range calendars, checking in for XP, and chatting in real time.</p><div class="project-tags mono"><span>REACT NATIVE</span><span>SUPABASE</span><span>ANDROID</span></div></div></a>
+          <a class="project-card" href="https://webdorks.vercel.app/" target="_blank" rel="noopener noreferrer"><div class="project-visual video-visual"><video autoplay muted loop playsinline preload="metadata" poster="public/assets/webdorks-poster.png"><source src="public/assets/webdorks.webm" type="video/webm"></video><span class="media-caption mono">A LOOK AT THE CURRENT VERSION</span></div><div class="project-body"><span class="project-type mono">WEB SEARCH</span><h3>WebDorks <span>↗</span></h3><p>I built this to keep useful search queries in one place. It fills in target details, filters the collection, and gets me to the query faster.</p><div class="project-tags mono"><span>OSINT</span><span>SEARCH</span></div></div></a>
           <a class="project-card" href="clix/" aria-label="Open CLIx command reference"><div class="project-visual clix-visual"><span class="clix-big">&gt;_</span><div class="clix-lines mono"><span>$ find a command</span><span>$ read an example</span><span class="red">$ keep moving_</span></div><span class="visual-corner mono">IN THIS SITE</span></div><div class="project-body"><span class="project-type mono">COMMAND REFERENCE</span><h3>CLIx <span>↗</span></h3><p>I wanted one place to search commands and examples. CLIx is the reference I ended up building.</p><div class="project-tags mono"><span>COMMANDS</span><span>GUIDES</span></div></div></a>
           <a class="project-card" href="https://github.com/root-Manas/macaron" target="_blank" rel="noopener noreferrer"><div class="project-visual"><video autoplay muted loop playsinline preload="metadata"><source src="public/assets/Macaron.webm" type="video/webm"></video></div><div class="project-body"><span class="project-type mono">RECON</span><h3>Macaron <span>↗</span></h3><p>A Go tool that brings several recon steps into one workflow.</p><div class="project-tags mono"><span>GO</span><span>RECON</span></div></div></a>
           <a class="project-card" href="https://github.com/root-Manas/Relaydeck" target="_blank" rel="noopener noreferrer"><div class="project-visual"><img src="public/assets/relaydeck-preview.png?v=2" alt="Relaydeck dark local dashboard preview" loading="lazy" width="1200" height="600"></div><div class="project-body"><span class="project-type mono">DISCORD BOT</span><h3>Relaydeck <span>↗</span></h3><p>I rebuilt Tweecord as a bot for RSS, GitHub releases, Bluesky, and X with your own API access. Slash commands manage sources and channels; the local dashboard handles API settings and delivery history.</p><div class="project-tags mono"><span>DISCORD</span><span>NODE.JS</span><span>FEEDS</span></div></div></a>
           <a class="project-card" href="https://gitium.vercel.app/explore" target="_blank" rel="noopener noreferrer"><div class="project-visual"><img src="public/assets/gitium-preview.png" alt="Gitium's searchable Essentials collection" loading="lazy" width="1270" height="760"></div><div class="project-body"><span class="project-type mono">GITHUB DISCOVERY · LIVE</span><h3>Gitium <span>↗</span></h3><p>I built Gitium to find useful things on GitHub. Search over 1,000 essentials, browse projects and organizations, explore their code, or find an issue to contribute to.</p></div></a>
           <article class="project-card"><div class="project-visual"><video autoplay muted loop playsinline preload="metadata"><source src="public/assets/Narrative.webm" type="video/webm"></video></div><div class="project-body"><span class="project-type mono">AN OLDER EXPERIMENT</span><h3>Narrative</h3><p>An ambitious interactive project that didn't work out. I'm keeping it here anyway.</p><div class="project-tags mono"><span>INTERACTIVE</span><span>STORYTELLING</span></div></div></article>
         </div>
-      </section>
-
-      <section class="section writing-section" id="writing" aria-labelledby="writing-title">
-        <div class="section-top"><span class="section-no mono">WRITING</span><span class="section-status mono"><span id="post-count">--</span> POSTS</span></div>
-        <div class="section-title-row"><div><h2 id="writing-title">What I'm <span>writing.</span></h2><p>I use these posts to work through a topic properly, with the details I wanted when I started reading about it.</p></div><a class="button button-outline" href="archive.html">All posts <span>↗</span></a></div>
-        <div id="blog-posts" class="post-grid" aria-live="polite"><p>Loading posts…</p></div>
       </section>
 
       <section class="section lab-section" id="lab" aria-labelledby="lab-title">
